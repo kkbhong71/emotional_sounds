@@ -1,0 +1,1174 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Suno AI 음악 수익화 완전 가이드 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Sora:wght@300;400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #08080c;
+  --bg2: #0e0e14;
+  --surface: #13131c;
+  --surface2: #1a1a27;
+  --surface3: #222233;
+  --amber: #f59e0b;
+  --amber-dim: #b45309;
+  --amber-glow: rgba(245,158,11,0.15);
+  --violet: #8b5cf6;
+  --violet-glow: rgba(139,92,246,0.12);
+  --emerald: #10b981;
+  --emerald-glow: rgba(16,185,129,0.12);
+  --rose: #f43f5e;
+  --sky: #38bdf8;
+  --text: #e8e6f0;
+  --text-dim: #8a8a9e;
+  --text-muted: #55556a;
+  --border: rgba(255,255,255,0.06);
+  --border-hover: rgba(255,255,255,0.12);
+  --radius: 14px;
+  --radius-sm: 8px;
+  --font-display: 'Sora', sans-serif;
+  --font-body: 'Noto Sans KR', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:var(--font-body);background:var(--bg);color:var(--text);line-height:1.85;overflow-x:hidden;-webkit-font-smoothing:antialiased;}
+::selection{background:var(--amber);color:#000;}
+::-webkit-scrollbar{width:6px;}
+::-webkit-scrollbar-track{background:var(--bg);}
+::-webkit-scrollbar-thumb{background:var(--surface3);border-radius:3px;}
+
+/* ========== HERO ========== */
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:2rem;overflow:hidden;}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 50% at 50% 30%,rgba(245,158,11,0.08),transparent 70%),radial-gradient(ellipse 50% 40% at 80% 70%,rgba(139,92,246,0.06),transparent),radial-gradient(ellipse 40% 50% at 15% 60%,rgba(56,189,248,0.04),transparent);}
+.hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,0.02) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,0.02) 1px,transparent 1px);background-size:60px 60px;mask-image:radial-gradient(ellipse 60% 50% at 50% 50%,#000,transparent);}
+.hero-content{position:relative;z-index:2;max-width:850px;}
+.hero-badge{display:inline-flex;align-items:center;gap:.6rem;background:var(--surface);border:1px solid var(--border);border-radius:100px;padding:.5rem 1.2rem;font-size:.82rem;color:var(--text-dim);margin-bottom:1.5rem;letter-spacing:.5px;}
+.hero-badge .dot{width:8px;height:8px;background:var(--emerald);border-radius:50%;animation:blink 2s infinite;}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
+.hero h1{font-family:var(--font-display);font-size:clamp(2.4rem,6vw,4.2rem);font-weight:800;line-height:1.15;margin-bottom:1rem;}
+.hero h1 .grad{background:linear-gradient(135deg,var(--amber) 0%,#fbbf24 40%,var(--violet) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
+.hero .sub{font-size:1.05rem;color:var(--text-dim);margin-bottom:2rem;max-width:600px;margin-left:auto;margin-right:auto;}
+.hero-stats{display:flex;gap:2rem;justify-content:center;flex-wrap:wrap;margin-top:2.5rem;}
+.hero-stat{text-align:center;}
+.hero-stat .num{font-family:var(--font-display);font-size:1.6rem;font-weight:800;color:var(--amber);}
+.hero-stat .label{font-size:.75rem;color:var(--text-muted);letter-spacing:1px;text-transform:uppercase;margin-top:.2rem;}
+.scroll-arrow{margin-top:3rem;font-size:1.5rem;color:var(--amber);animation:float 2.5s ease-in-out infinite;}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(12px)}}
+
+/* ========== NAV ========== */
+.nav{position:sticky;top:0;z-index:100;background:rgba(8,8,12,0.92);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);padding:0;}
+.nav-inner{max-width:1200px;margin:0 auto;display:flex;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none;gap:0;}
+.nav-inner::-webkit-scrollbar{display:none;}
+.nav-tab{flex-shrink:0;padding:.85rem 1.2rem;font-size:.82rem;font-weight:500;color:var(--text-muted);cursor:pointer;border-bottom:2px solid transparent;transition:all .3s;white-space:nowrap;letter-spacing:.3px;}
+.nav-tab:hover{color:var(--text-dim);}
+.nav-tab.active{color:var(--amber);border-bottom-color:var(--amber);}
+
+/* ========== LAYOUT ========== */
+.main{max-width:960px;margin:0 auto;padding:0 1.5rem;}
+.section{padding:5rem 0;display:none;}
+.section.active{display:block;animation:fadeUp .4s ease;}
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+
+.section-header{margin-bottom:3rem;}
+.section-num{font-family:var(--font-display);font-size:.7rem;font-weight:700;letter-spacing:4px;text-transform:uppercase;color:var(--amber);margin-bottom:.5rem;}
+.section-title{font-family:var(--font-display);font-size:clamp(1.6rem,3.5vw,2.4rem);font-weight:800;line-height:1.25;margin-bottom:.75rem;}
+.section-desc{font-size:1rem;color:var(--text-dim);max-width:700px;}
+
+/* ========== CARDS ========== */
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:1.75rem;margin-bottom:1.25rem;transition:all .3s;position:relative;}
+.card:hover{border-color:var(--border-hover);box-shadow:0 4px 24px rgba(0,0,0,0.3);}
+.card-accent{border-left:3px solid var(--amber);}
+.card-violet{border-left:3px solid var(--violet);}
+.card-emerald{border-left:3px solid var(--emerald);}
+.card-rose{border-left:3px solid var(--rose);}
+.card h3{font-family:var(--font-display);font-size:1.05rem;font-weight:700;margin-bottom:1rem;display:flex;align-items:center;gap:.65rem;}
+.card h3 .ico{width:32px;height:32px;border-radius:var(--radius-sm);display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0;}
+.ico-amber{background:var(--amber-glow);} .ico-violet{background:var(--violet-glow);} .ico-emerald{background:var(--emerald-glow);}
+.card p,.card li{font-size:.92rem;color:var(--text-dim);line-height:1.9;}
+.card ul{list-style:none;padding:0;}
+.card li{padding:.35rem 0;padding-left:1.4rem;position:relative;}
+.card li::before{content:'▸';position:absolute;left:0;color:var(--amber);font-size:.8rem;top:.45rem;}
+.card li strong{color:var(--text);}
+
+.card-grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:1.25rem;}
+
+/* ========== ALERT BOXES ========== */
+.alert{border-radius:var(--radius);padding:1.25rem 1.5rem;margin:1.5rem 0;font-size:.9rem;}
+.alert-warn{background:rgba(245,158,11,0.08);border:1px solid rgba(245,158,11,0.2);}
+.alert-warn .alert-title{color:var(--amber);}
+.alert-info{background:rgba(56,189,248,0.06);border:1px solid rgba(56,189,248,0.15);}
+.alert-info .alert-title{color:var(--sky);}
+.alert-ok{background:rgba(16,185,129,0.06);border:1px solid rgba(16,185,129,0.15);}
+.alert-ok .alert-title{color:var(--emerald);}
+.alert-danger{background:rgba(244,63,94,0.06);border:1px solid rgba(244,63,94,0.15);}
+.alert-danger .alert-title{color:var(--rose);}
+.alert-title{font-weight:700;font-size:.95rem;margin-bottom:.4rem;display:flex;align-items:center;gap:.4rem;}
+.alert p{color:var(--text-dim);}
+
+/* ========== STEPS ========== */
+.step-list{counter-reset:step;margin:1.5rem 0;}
+.step-item{position:relative;padding-left:3rem;padding-bottom:2rem;border-left:2px solid var(--surface3);margin-left:.75rem;}
+.step-item:last-child{border-left-color:transparent;padding-bottom:0;}
+.step-item::before{counter-increment:step;content:counter(step);position:absolute;left:-14px;top:0;width:26px;height:26px;background:var(--amber);color:#000;border-radius:50%;font-family:var(--font-display);font-size:.75rem;font-weight:800;display:flex;align-items:center;justify-content:center;}
+.step-item h4{font-size:.98rem;font-weight:700;margin-bottom:.3rem;color:var(--text);}
+.step-item p{font-size:.88rem;color:var(--text-dim);}
+
+/* ========== PROMPT BUILDER ========== */
+.prompt-builder{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:1.75rem;margin:1.5rem 0;}
+.prompt-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem;}
+.prompt-row .label{font-size:.78rem;font-weight:600;color:var(--amber);letter-spacing:1px;text-transform:uppercase;width:100%;margin-bottom:.25rem;}
+.chip{padding:.4rem .85rem;border-radius:100px;font-size:.82rem;border:1px solid var(--border);color:var(--text-dim);cursor:pointer;transition:all .25s;user-select:none;}
+.chip:hover{border-color:var(--amber);color:var(--text);}
+.chip.selected{background:var(--amber-glow);border-color:var(--amber);color:var(--amber);}
+.prompt-output{background:var(--bg2);border:1px solid var(--border);border-radius:var(--radius-sm);padding:1.25rem;margin-top:1rem;font-family:var(--font-mono);font-size:.85rem;color:var(--amber);line-height:1.7;min-height:80px;position:relative;word-break:break-word;}
+.prompt-copy{background:var(--surface2);border:1px solid var(--border);border-radius:6px;padding:.3rem .7rem;font-size:.72rem;color:var(--text-dim);cursor:pointer;transition:all .2s;}
+.prompt-copy:hover{border-color:var(--amber);color:var(--amber);}
+.prompt-btns{position:absolute;top:.75rem;right:.75rem;display:flex;gap:.4rem;}
+
+/* ========== WORKFLOW DIAGRAM ========== */
+.workflow{display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;margin:2rem 0;}
+.wf-node{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:1.2rem;text-align:center;min-width:140px;flex:1;max-width:200px;transition:all .3s;}
+.wf-node:hover{border-color:var(--amber);transform:translateY(-3px);}
+.wf-node .wf-icon{font-size:1.8rem;margin-bottom:.5rem;}
+.wf-node .wf-label{font-size:.82rem;font-weight:600;color:var(--text);margin-bottom:.2rem;}
+.wf-node .wf-detail{font-size:.72rem;color:var(--text-muted);}
+.wf-arrow{display:flex;align-items:center;color:var(--amber);font-size:1.2rem;flex-shrink:0;}
+
+/* ========== TABLE ========== */
+.data-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem;}
+.data-table th{padding:.85rem;text-align:left;font-size:.72rem;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--amber);border-bottom:1px solid var(--surface3);}
+.data-table td{padding:.85rem;color:var(--text-dim);border-bottom:1px solid var(--border);}
+.data-table tr:hover td{color:var(--text);background:rgba(255,255,255,0.01);}
+.badge{display:inline-block;padding:.15rem .55rem;border-radius:5px;font-size:.72rem;font-weight:600;}
+.badge-ok{background:rgba(16,185,129,0.12);color:var(--emerald);}
+.badge-warn{background:rgba(245,158,11,0.12);color:var(--amber);}
+.badge-no{background:rgba(244,63,94,0.12);color:var(--rose);}
+
+/* ========== CHECKLIST ========== */
+.checklist{list-style:none;padding:0;margin:1rem 0;}
+.checklist li{display:flex;align-items:flex-start;gap:.75rem;padding:.65rem 0;border-bottom:1px solid var(--border);font-size:.9rem;color:var(--text-dim);cursor:pointer;transition:color .2s;}
+.checklist li .box{width:20px;height:20px;border:2px solid var(--surface3);border-radius:5px;flex-shrink:0;margin-top:2px;transition:all .2s;display:flex;align-items:center;justify-content:center;font-size:.7rem;color:transparent;}
+.checklist li.checked .box{border-color:var(--emerald);background:var(--emerald);color:#000;}
+.checklist li.checked{color:var(--text-muted);text-decoration:line-through;}
+
+/* ========== CALCULATOR ========== */
+.calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;margin:1.5rem 0;}
+.calc-field label{display:block;font-size:.78rem;font-weight:600;color:var(--text-dim);margin-bottom:.35rem;letter-spacing:.5px;}
+.calc-field input,.calc-field select{width:100%;padding:.65rem .85rem;background:var(--bg2);border:1px solid var(--border);border-radius:var(--radius-sm);color:var(--text);font-size:.9rem;font-family:var(--font-body);outline:none;transition:border .2s;}
+.calc-field input:focus,.calc-field select:focus{border-color:var(--amber);}
+.calc-result{background:linear-gradient(135deg,var(--amber-glow),var(--violet-glow));border:1px solid rgba(245,158,11,0.2);border-radius:var(--radius);padding:1.5rem;margin-top:1.5rem;text-align:center;}
+.calc-result .big-num{font-family:var(--font-display);font-size:2.2rem;font-weight:800;color:var(--amber);}
+.calc-result .calc-label{font-size:.82rem;color:var(--text-dim);margin-top:.3rem;}
+
+/* ========== ACCORDION ========== */
+.accord{margin:1.25rem 0;}
+.accord-item{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-sm);margin-bottom:.6rem;overflow:hidden;}
+.accord-head{padding:1rem 1.25rem;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:.95rem;transition:background .2s;}
+.accord-head:hover{background:var(--surface2);}
+.accord-head .arr{color:var(--amber);transition:transform .3s;font-size:.8rem;}
+.accord-item.open .arr{transform:rotate(180deg);}
+.accord-body{max-height:0;overflow:hidden;transition:max-height .4s ease;padding:0 1.25rem;}
+.accord-item.open .accord-body{max-height:3000px;padding:0 1.25rem 1.25rem;}
+
+/* ========== TABS inside sections ========== */
+.sub-tabs{display:flex;gap:.5rem;margin-bottom:1.5rem;flex-wrap:wrap;}
+.sub-tab{padding:.5rem 1rem;border-radius:100px;font-size:.82rem;font-weight:500;color:var(--text-muted);border:1px solid var(--border);cursor:pointer;transition:all .25s;}
+.sub-tab:hover{color:var(--text-dim);border-color:var(--border-hover);}
+.sub-tab.active{color:var(--amber);border-color:var(--amber);background:var(--amber-glow);}
+.sub-content{display:none;}
+.sub-content.active{display:block;animation:fadeUp .3s ease;}
+
+/* ========== PROMPT EXAMPLES ========== */
+.prompt-example{background:var(--bg2);border:1px solid var(--border);border-radius:var(--radius-sm);padding:1rem 1.25rem;margin:.75rem 0;position:relative;}
+.prompt-example .pe-copy{position:absolute;top:.75rem;right:.75rem;background:var(--surface2);border:1px solid var(--border);border-radius:6px;padding:.3rem .7rem;font-size:.72rem;color:var(--text-muted);cursor:pointer;transition:all .2s;opacity:0;}
+.prompt-example:hover .pe-copy{opacity:1;}
+.prompt-example .pe-copy:hover{border-color:var(--amber);color:var(--amber);}
+.prompt-example .pe-label{font-size:.72rem;font-weight:600;color:var(--amber);letter-spacing:1px;text-transform:uppercase;margin-bottom:.5rem;}
+.prompt-example code{font-family:var(--font-mono);font-size:.83rem;color:var(--sky);line-height:1.7;display:block;white-space:pre-wrap;}
+.prompt-example .pe-result{margin-top:.75rem;padding-top:.75rem;border-top:1px solid var(--border);font-size:.82rem;color:var(--text-dim);}
+
+/* ========== TIMELINE ========== */
+.timeline{position:relative;padding-left:2.5rem;margin:2rem 0;}
+.timeline::before{content:'';position:absolute;left:.75rem;top:0;bottom:0;width:2px;background:linear-gradient(to bottom,var(--amber),var(--violet),var(--emerald));}
+.tl-item{position:relative;padding-bottom:2.5rem;}
+.tl-item::before{content:'';position:absolute;left:-2.5rem;top:.25rem;width:16px;height:16px;background:var(--amber);border-radius:50%;border:3px solid var(--bg);transform:translateX(.67rem);}
+.tl-item h4{font-family:var(--font-display);font-size:.95rem;font-weight:700;color:var(--amber);margin-bottom:.3rem;}
+.tl-item p{font-size:.88rem;color:var(--text-dim);}
+
+/* ========== RESOURCE LINKS ========== */
+.res-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem;margin:1.5rem 0;}
+.res-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-sm);padding:1.25rem;transition:all .3s;cursor:pointer;text-decoration:none;display:block;}
+.res-card:hover{border-color:var(--amber);transform:translateY(-2px);}
+.res-card .res-name{font-weight:700;font-size:.92rem;color:var(--text);margin-bottom:.3rem;}
+.res-card .res-desc{font-size:.8rem;color:var(--text-muted);}
+.res-card .res-tag{display:inline-block;margin-top:.5rem;font-size:.7rem;padding:.2rem .5rem;border-radius:4px;background:var(--amber-glow);color:var(--amber);font-weight:600;}
+
+/* ========== FOOTER ========== */
+.footer{text-align:center;padding:3rem 1rem;border-top:1px solid var(--border);margin-top:2rem;}
+.footer p{font-size:.82rem;color:var(--text-muted);}
+
+/* ========== PROGRESS BAR ========== */
+.progress-bar{position:fixed;top:0;left:0;height:2px;background:linear-gradient(90deg,var(--amber),var(--violet));z-index:200;transition:width .2s;width:0%;}
+
+/* ========== RESPONSIVE ========== */
+@media(max-width:640px){
+  .nav-tab{padding:.7rem .9rem;font-size:.76rem;}
+  .card{padding:1.25rem;}
+  .workflow{flex-direction:column;align-items:center;}
+  .wf-arrow{transform:rotate(90deg);}
+  .hero-stats{gap:1.5rem;}
+  .prompt-row{gap:.35rem;}
+  .chip{padding:.35rem .65rem;font-size:.78rem;}
+}
+</style>
+</head>
+<body>
+
+<div class="progress-bar" id="progressBar"></div>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <div class="hero-badge"><span class="dot"></span>@emotional.orbit7 · 채널 활성화됨</div>
+    <h1><span class="grad">Suno AI 음악</span><br>수익화 완전 가이드</h1>
+    <p class="sub">2026년 최신 정책 기반 — Suno 프롬프트 작성부터 YouTube·스트리밍·다중 수익화까지 초보자도 따라할 수 있는 올인원 웹앱</p>
+    <div class="hero-stats">
+      <div class="hero-stat"><div class="num">8</div><div class="label">핵심 모듈</div></div>
+      <div class="hero-stat"><div class="num">50+</div><div class="label">실전 프롬프트</div></div>
+      <div class="hero-stat"><div class="num">90일</div><div class="label">액션 플랜</div></div>
+      <div class="hero-stat"><div class="num">7+</div><div class="label">수익 채널</div></div>
+    </div>
+    <div class="scroll-arrow">↓</div>
+  </div>
+</section>
+
+<!-- ===== NAV ===== -->
+<nav class="nav" id="mainNav">
+  <div class="nav-inner">
+    <div class="nav-tab active" data-tab="tab-start">⚡ 시작하기</div>
+    <div class="nav-tab" data-tab="tab-prompt">🎹 프롬프트</div>
+    <div class="nav-tab" data-tab="tab-youtube">📺 YouTube</div>
+    <div class="nav-tab" data-tab="tab-distrokid">🎧 DistroKid</div>
+    <div class="nav-tab" data-tab="tab-multi">💰 다중수익</div>
+    <div class="nav-tab" data-tab="tab-advanced">🚀 고도화</div>
+    <div class="nav-tab" data-tab="tab-plan">📋 90일 플랜</div>
+    <div class="nav-tab" data-tab="tab-tools">🔧 도구·리소스</div>
+  </div>
+</nav>
+
+<!-- ===== MAIN ===== -->
+<div class="main">
+
+<!-- ==================== TAB 1: 시작하기 ==================== -->
+<section class="section active" id="tab-start">
+  <div class="section-header">
+    <div class="section-num">Module 01</div>
+    <h2 class="section-title">수익화 사전 준비</h2>
+    <p class="section-desc">수익화의 첫 번째 단계는 '권리 확보'와 '전략 설정'입니다. 이 기초를 건너뛰면 나중에 모든 것이 무너질 수 있습니다.</p>
+  </div>
+
+  <div class="alert alert-danger">
+    <div class="alert-title">🚫 절대 주의 — 무료 플랜 음악은 수익화 불가</div>
+    <p>Suno <strong>무료(Free) 플랜</strong>에서 만든 음악은 Suno가 소유합니다. 나중에 유료로 업그레이드해도 소급 적용되지 않습니다. <strong>반드시 유료 플랜 상태에서 새로 생성</strong>해야 상업적 사용이 가능합니다.</p>
+  </div>
+
+  <div class="card-grid-2">
+    <div class="card card-accent">
+      <h3><span class="ico ico-amber">💳</span>Suno 플랜 비교</h3>
+      <table class="data-table">
+        <tr><th>항목</th><th>Pro $10/월</th><th>Premier $30/월</th></tr>
+        <tr><td>상업적 사용</td><td><span class="badge badge-ok">✓ 가능</span></td><td><span class="badge badge-ok">✓ 가능</span></td></tr>
+        <tr><td>Suno 로열티</td><td>0%</td><td>0%</td></tr>
+        <tr><td>크레딧</td><td>2,500/월</td><td>10,000/월</td></tr>
+        <tr><td>Stems 분리</td><td><span class="badge badge-no">✗</span></td><td><span class="badge badge-ok">✓</span></td></tr>
+        <tr><td>Studio 접근</td><td><span class="badge badge-no">✗</span></td><td><span class="badge badge-ok">✓</span></td></tr>
+        <tr><td>해지 후 권리</td><td colspan="2">구독 중 만든 곡은 유지됨</td></tr>
+      </table>
+      <p style="margin-top:.75rem;font-size:.82rem;">💡 대부분의 초보자는 <strong>Pro 플랜으로 충분</strong>합니다. 상업적 권리는 동일합니다.</p>
+    </div>
+
+    <div class="card card-violet">
+      <h3><span class="ico ico-violet">⚖️</span>2026 저작권 현실</h3>
+      <ul>
+        <li>2025 WMG-Suno 합의 후 "소유권" 대신 <strong>"상업적 라이선스"</strong> 부여 구조로 변경</li>
+        <li>미국 저작권청은 AI 생성물을 저작권 등록 대상으로 인정하지 않는 경향</li>
+        <li>타인이 복제해도 법적 대응이 어려움 — <strong>직접 가사·보컬·악기 추가 시 보호 강화</strong></li>
+        <li>모든 플랫폼에서 <strong>AI 사용 공개(Disclosure) 필수</strong></li>
+        <li>Suno를 "레퍼런스 트랙"으로 사용하고 직접 편집하는 것이 가장 안전한 전략</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card card-emerald" style="margin-top:1.25rem;">
+    <h3><span class="ico ico-emerald">🎯</span>emotional.orbit7 니치 전략</h3>
+    <p style="margin-bottom:1rem;">"emotional" 키워드는 2026년 YouTube 프리미엄 니치입니다. 아래에서 채널의 세부 포지션을 선택하세요:</p>
+    <table class="data-table">
+      <tr><th>니치</th><th>RPM</th><th>특징</th><th>난이도</th></tr>
+      <tr><td>🌙 감성 수면 음악</td><td><span class="badge badge-ok">$3~$8</span></td><td>롱폼으로 시청시간 극대화</td><td>★☆☆</td></tr>
+      <tr><td>📚 Lo-fi / Study</td><td><span class="badge badge-ok">$3~$6</span></td><td>학생·직장인 꾸준한 수요</td><td>★☆☆</td></tr>
+      <tr><td>🎬 시네마틱</td><td><span class="badge badge-ok">$5~$10</span></td><td>영상 제작자 배경음 수요</td><td>★★☆</td></tr>
+      <tr><td>🧘 명상 / Ambient</td><td><span class="badge badge-ok">$4~$8</span></td><td>명상·요가 광고주 선호</td><td>★☆☆</td></tr>
+      <tr><td>🎹 감성 피아노</td><td><span class="badge badge-ok">$4~$7</span></td><td>감성 카페·힐링 콘텐츠</td><td>★☆☆</td></tr>
+    </table>
+    <div class="alert alert-info" style="margin-top:1rem;">
+      <div class="alert-title">💡 추천 조합 전략</div>
+      <p>"감성 피아노 + 수면 음악"을 주력으로, "시네마틱"을 보조로 가져가면 채널 정체성은 유지하면서도 콘텐츠 다양성을 확보할 수 있습니다.</p>
+    </div>
+  </div>
+
+  <div class="alert alert-ok" style="margin-top:1.5rem;">
+    <div class="alert-title">✅ Phase 0 체크리스트</div>
+    <ul class="checklist" id="check0">
+      <li onclick="toggleCheck(this)"><span class="box">✓</span>Suno Pro 또는 Premier 유료 플랜 확인</li>
+      <li onclick="toggleCheck(this)"><span class="box">✓</span>채널 니치(세부 장르) 1~2개 확정</li>
+      <li onclick="toggleCheck(this)"><span class="box">✓</span>아티스트명 / 브랜드명 결정 (예: Emotional Orbit)</li>
+      <li onclick="toggleCheck(this)"><span class="box">✓</span>YouTube 채널 프로필·배너·소개란 작성</li>
+      <li onclick="toggleCheck(this)"><span class="box">✓</span>DistroKid 계정 가입 ($22.99/년)</li>
+      <li onclick="toggleCheck(this)"><span class="box">✓</span>커버 아트 템플릿 3~5개 제작 (Canva)</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ==================== TAB 2: 프롬프트 마스터 ==================== -->
+<section class="section" id="tab-prompt">
+  <div class="section-header">
+    <div class="section-num">Module 02</div>
+    <h2 class="section-title">Suno 프롬프트 마스터 클래스</h2>
+    <p class="section-desc">좋은 프롬프트가 좋은 음악을 만듭니다. 체계적인 프롬프트 작성법을 배우고, 인터랙티브 빌더로 직접 만들어 보세요.</p>
+  </div>
+
+  <div class="sub-tabs">
+    <div class="sub-tab active" data-sub="prompt-basics">기초 구조</div>
+    <div class="sub-tab" data-sub="prompt-builder">프롬프트 빌더</div>
+    <div class="sub-tab" data-sub="prompt-examples">니치별 예시 50선</div>
+    <div class="sub-tab" data-sub="prompt-tips">고급 팁</div>
+  </div>
+
+  <!-- 기초 구조 -->
+  <div class="sub-content active" id="prompt-basics">
+    <div class="card card-accent">
+      <h3><span class="ico ico-amber">📐</span>프롬프트 공식 (5요소)</h3>
+      <p style="margin-bottom:1rem;">Suno 프롬프트는 다음 5가지 요소를 조합하면 일관된 고품질 결과를 얻을 수 있습니다:</p>
+      <div class="step-list">
+        <div class="step-item">
+          <h4>장르 & 스타일 (Genre)</h4>
+          <p>ambient, lo-fi, cinematic, jazz, classical, electronic, new age, post-rock 등. 2~3개를 조합하면 독특한 사운드가 나옵니다.</p>
+        </div>
+        <div class="step-item">
+          <h4>분위기 & 감정 (Mood)</h4>
+          <p>peaceful, melancholic, dreamy, hopeful, nostalgic, ethereal, warm, bittersweet 등. 음악의 감정적 방향을 결정합니다.</p>
+        </div>
+        <div class="step-item">
+          <h4>악기 구성 (Instrumentation)</h4>
+          <p>solo piano, warm strings, gentle synth pads, soft acoustic guitar, ambient textures, deep bass, harp, celesta 등 구체적일수록 좋습니다.</p>
+        </div>
+        <div class="step-item">
+          <h4>기술적 요소 (Technical)</h4>
+          <p>tempo (60-180 BPM), reverb-heavy, wide stereo, lo-fi production, crisp mixing, vinyl warmth, tape saturation 등.</p>
+        </div>
+        <div class="step-item">
+          <h4>용도 & 상황 (Context)</h4>
+          <p>for studying, background for meditation, late night drive, rainy afternoon, healing session 등. Suno가 맥락을 이해하는 데 큰 도움이 됩니다.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="alert alert-warn">
+      <div class="alert-title">⚠️ 프롬프트 작성 시 반드시 피해야 할 것</div>
+      <p>• <strong>특정 아티스트 이름 사용 금지</strong> — "sound like Taylor Swift" → 저작권 분쟁 + DistroKid 거부<br>
+      • <strong>"in the style of [아티스트]"</strong> 대신 → 스타일 특징을 묘사 ("breathy female vocals, minimalist production")<br>
+      • <strong>기존 곡 제목 언급 금지</strong> — "like Moonlight Sonata" → 유사도 높은 결과물 = Content ID 클레임<br>
+      • <strong>너무 짧은 프롬프트</strong> — "sad piano" 같은 1~2단어는 품질이 낮고 예측 불가능</p>
+    </div>
+
+    <div class="prompt-example">
+      <div class="pe-label">❌ 나쁜 프롬프트</div>
+      <code>sad piano music</code>
+      <div class="pe-result">→ 결과: 단조롭고 예측 가능한 사운드, 다른 생성물과 유사할 확률 높음</div>
+    </div>
+    <div class="prompt-example">
+      <div class="pe-label">✅ 좋은 프롬프트</div>
+      <code>Emotional ambient piano, slow and reflective, with warm cello undertones, gentle rain texture in the background, reverb-heavy, wide stereo imaging, 62 BPM, cinematic and peaceful, perfect for late-night contemplation and healing</code>
+      <div class="pe-result">→ 결과: 독특하고 고품질의 감성 트랙, 니치에 맞는 일관된 사운드</div>
+    </div>
+  </div>
+
+  <!-- 프롬프트 빌더 -->
+  <div class="sub-content" id="prompt-builder">
+    <div class="prompt-builder">
+      <h3 style="margin-bottom:1.25rem;font-family:var(--font-display);font-weight:700;">🎛️ 인터랙티브 프롬프트 빌더</h3>
+      <p style="font-size:.88rem;color:var(--text-dim);margin-bottom:1.5rem;">각 카테고리에서 원하는 요소를 클릭하세요. 자동으로 최적화된 프롬프트가 생성됩니다.</p>
+
+      <div class="prompt-row"><div class="label">🎵 장르</div>
+        <span class="chip" data-cat="genre">ambient</span><span class="chip" data-cat="genre">lo-fi</span><span class="chip" data-cat="genre">cinematic</span><span class="chip" data-cat="genre">classical</span><span class="chip" data-cat="genre">new age</span><span class="chip" data-cat="genre">jazz</span><span class="chip" data-cat="genre">electronic</span><span class="chip" data-cat="genre">post-rock</span><span class="chip" data-cat="genre">chillhop</span><span class="chip" data-cat="genre">neo-classical</span>
+      </div>
+      <div class="prompt-row"><div class="label">💭 분위기</div>
+        <span class="chip" data-cat="mood">peaceful</span><span class="chip" data-cat="mood">melancholic</span><span class="chip" data-cat="mood">dreamy</span><span class="chip" data-cat="mood">hopeful</span><span class="chip" data-cat="mood">nostalgic</span><span class="chip" data-cat="mood">ethereal</span><span class="chip" data-cat="mood">warm</span><span class="chip" data-cat="mood">bittersweet</span><span class="chip" data-cat="mood">mysterious</span><span class="chip" data-cat="mood">uplifting</span>
+      </div>
+      <div class="prompt-row"><div class="label">🎹 악기</div>
+        <span class="chip" data-cat="inst">solo piano</span><span class="chip" data-cat="inst">warm strings</span><span class="chip" data-cat="inst">synth pads</span><span class="chip" data-cat="inst">acoustic guitar</span><span class="chip" data-cat="inst">cello</span><span class="chip" data-cat="inst">harp</span><span class="chip" data-cat="inst">flute</span><span class="chip" data-cat="inst">music box</span><span class="chip" data-cat="inst">deep bass</span><span class="chip" data-cat="inst">vibraphone</span>
+      </div>
+      <div class="prompt-row"><div class="label">🎚️ 기술</div>
+        <span class="chip" data-cat="tech">reverb-heavy</span><span class="chip" data-cat="tech">wide stereo</span><span class="chip" data-cat="tech">lo-fi production</span><span class="chip" data-cat="tech">vinyl warmth</span><span class="chip" data-cat="tech">tape saturation</span><span class="chip" data-cat="tech">crisp mixing</span><span class="chip" data-cat="tech">ASMR-quality</span><span class="chip" data-cat="tech">spatial audio</span>
+      </div>
+      <div class="prompt-row"><div class="label">🎯 용도</div>
+        <span class="chip" data-cat="ctx">for deep sleep</span><span class="chip" data-cat="ctx">study session</span><span class="chip" data-cat="ctx">meditation</span><span class="chip" data-cat="ctx">late-night drive</span><span class="chip" data-cat="ctx">rainy afternoon</span><span class="chip" data-cat="ctx">morning routine</span><span class="chip" data-cat="ctx">healing therapy</span><span class="chip" data-cat="ctx">café ambience</span>
+      </div>
+      <div class="prompt-row"><div class="label">⏱️ 템포</div>
+        <span class="chip" data-cat="bpm">50 BPM</span><span class="chip" data-cat="bpm">60 BPM</span><span class="chip" data-cat="bpm">70 BPM</span><span class="chip" data-cat="bpm">80 BPM</span><span class="chip" data-cat="bpm">90 BPM</span><span class="chip" data-cat="bpm">100 BPM</span><span class="chip" data-cat="bpm">120 BPM</span>
+      </div>
+
+      <div class="prompt-output" id="promptResult">
+        <span class="prompt-btns"><span class="prompt-copy" onclick="resetPrompt()">🔄 초기화</span><span class="prompt-copy" onclick="copyPrompt()">📋 복사</span></span>
+        <span style="color:var(--text-muted);">위에서 요소를 선택하면 프롬프트가 여기에 생성됩니다...</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 니치별 예시 -->
+  <div class="sub-content" id="prompt-examples">
+    <div class="accord">
+      <div class="accord-item open">
+        <div class="accord-head" onclick="toggleAccord(this)"><span>🌙 수면 / 릴렉싱 음악 프롬프트 (10선)</span><span class="arr">▼</span></div>
+        <div class="accord-body">
+          <div class="prompt-example"><div class="pe-label">Sleep 01</div><code>Deep ambient sleep music, ultra-slow tempo at 50 BPM, warm drone pads with gentle piano notes fading in and out, soft white noise texture, reverb-heavy, designed for 8-hour overnight listening, ASMR-quality production</code></div>
+          <div class="prompt-example"><div class="pe-label">Sleep 02</div><code>Soothing lullaby ambient, music box melody with ethereal choir pads, slow tempo 55 BPM, warm and cozy feeling like a soft blanket, tape warmth, perfect for baby sleep and nursery</code></div>
+          <div class="prompt-example"><div class="pe-label">Sleep 03</div><code>Ocean waves ambient sleep, gentle piano arpeggios over deep sea sounds, 52 BPM, wide stereo, no percussion, ultra-peaceful, reverb-heavy with long decay tails</code></div>
+          <div class="prompt-example"><div class="pe-label">Sleep 04</div><code>Rain and piano sleep music, soft melodic piano with realistic rain sounds, thunderstorm in the far distance, 58 BPM, warm analog feeling, cinematic and comforting</code></div>
+          <div class="prompt-example"><div class="pe-label">Sleep 05</div><code>Crystal singing bowl meditation sleep, ethereal drones with gentle bell textures, 48 BPM, spatial audio, deeply calming, tibetan healing vibes, no rhythm section</code></div>
+          <div class="prompt-example"><div class="pe-label">Sleep 06</div><code>Forest night ambient sleep music, cricket sounds with gentle flute melody, warm cello drone underneath, 54 BPM, nature-inspired, organic and healing</code></div>
+          <div class="prompt-example"><div class="pe-label">Sleep 07</div><code>Weightless ambient for deep REM sleep, slowly evolving synth textures, sub-bass frequencies, 45 BPM, minimal melody, focus on texture and space, professional mastering</code></div>
+          <div class="prompt-example"><div class="pe-label">Sleep 08</div><code>Warm fireplace ambient sleep, crackling fire sounds with distant soft piano, cozy winter night atmosphere, 56 BPM, analog warmth, vinyl texture</code></div>
+          <div class="prompt-example"><div class="pe-label">Sleep 09</div><code>Stargazing ambient sleep music, celestial synth pads with gentle harp arpeggios, wide stereo field, 50 BPM, cosmic and dreamy, aurora borealis feeling</code></div>
+          <div class="prompt-example"><div class="pe-label">Sleep 10</div><code>Japanese zen garden ambient sleep, koto and bamboo flute with gentle water stream, 52 BPM, minimalist and contemplative, wabi-sabi aesthetic, peaceful</code></div>
+        </div>
+      </div>
+      <div class="accord-item">
+        <div class="accord-head" onclick="toggleAccord(this)"><span>📚 Lo-fi / Study 프롬프트 (10선)</span><span class="arr">▼</span></div>
+        <div class="accord-body">
+          <div class="prompt-example"><div class="pe-label">Study 01</div><code>Lo-fi hip hop beats, jazzy piano chords with vinyl crackle, dusty drum machine, warm bass, 85 BPM, nostalgic and cozy, perfect for late-night study sessions</code></div>
+          <div class="prompt-example"><div class="pe-label">Study 02</div><code>Chill study beats, gentle Rhodes piano with tape wobble, soft boom bap drums, 80 BPM, lo-fi production, rainy window atmosphere, warm and focused</code></div>
+          <div class="prompt-example"><div class="pe-label">Study 03</div><code>Coffee shop lo-fi, smooth jazz guitar with lo-fi drums, vinyl warmth, muted trumpet in background, 78 BPM, relaxed and productive atmosphere</code></div>
+          <div class="prompt-example"><div class="pe-label">Study 04</div><code>Anime-inspired lo-fi study music, bright piano melody with gentle beat, cherry blossom feeling, 82 BPM, warm and hopeful, Japanese city pop influence</code></div>
+          <div class="prompt-example"><div class="pe-label">Study 05</div><code>Deep focus ambient electronic, minimal techno influence with soft pads, repetitive but evolving melody, 90 BPM, clean and modern, concentration enhancing</code></div>
+          <div class="prompt-example"><div class="pe-label">Study 06</div><code>Chillhop beats with acoustic guitar, finger-picked nylon guitar over lo-fi drums, vinyl crackle, 75 BPM, Sunday morning feeling, warm and gentle</code></div>
+          <div class="prompt-example"><div class="pe-label">Study 07</div><code>Library ambient study music, very soft classical piano with paper turning sounds, barely audible strings, 65 BPM, ultra-minimal, maximum focus</code></div>
+          <div class="prompt-example"><div class="pe-label">Study 08</div><code>Synthwave study beats, retro synth arpeggios with modern lo-fi production, neon-lit late night coding session, 88 BPM, futuristic yet cozy</code></div>
+          <div class="prompt-example"><div class="pe-label">Study 09</div><code>Rainy day lo-fi jazz, smooth saxophone over gentle hip-hop beat, rain on window, 76 BPM, melancholic but productive, warm tape saturation</code></div>
+          <div class="prompt-example"><div class="pe-label">Study 10</div><code>Minimal piano study ambient, single piano with long reverb tails, occasional soft electronic glitches, 70 BPM, Ryuichi Sakamoto-inspired minimalism, contemplative</code></div>
+        </div>
+      </div>
+      <div class="accord-item">
+        <div class="accord-head" onclick="toggleAccord(this)"><span>🎬 시네마틱 / 감성 프롬프트 (10선)</span><span class="arr">▼</span></div>
+        <div class="accord-body">
+          <div class="prompt-example"><div class="pe-label">Cinema 01</div><code>Epic emotional cinematic, soaring orchestral strings with solo piano, building crescendo, 72 BPM, hopeful and triumphant, film trailer quality, wide dynamic range</code></div>
+          <div class="prompt-example"><div class="pe-label">Cinema 02</div><code>Melancholic cinematic piano, solo grand piano with subtle string section, bittersweet and reflective, 66 BPM, indie film score, intimate and vulnerable</code></div>
+          <div class="prompt-example"><div class="pe-label">Cinema 03</div><code>Post-apocalyptic ambient cinematic, desolate synthesizer landscape with distant piano echoes, 58 BPM, haunting and beautiful, Blade Runner atmosphere</code></div>
+          <div class="prompt-example"><div class="pe-label">Cinema 04</div><code>Romantic cinematic waltz, elegant piano with lush strings and gentle woodwinds, 108 BPM in 3/4 time, golden hour feeling, warm film grain aesthetic</code></div>
+          <div class="prompt-example"><div class="pe-label">Cinema 05</div><code>Documentary underscore, thoughtful and neutral, gentle piano with ambient textures, 68 BPM, modern and clean production, informative mood without being dramatic</code></div>
+          <div class="prompt-example"><div class="pe-label">Cinema 06</div><code>Emotional victory anthem, orchestral buildup from quiet piano to full symphony, 80 BPM, tears of joy moment, Olympic ceremony feeling, grand and uplifting</code></div>
+          <div class="prompt-example"><div class="pe-label">Cinema 07</div><code>Dark thriller cinematic, tense strings with electronic pulse, mysterious piano motif, 74 BPM, suspenseful atmosphere, Hans Zimmer-inspired tension building</code></div>
+          <div class="prompt-example"><div class="pe-label">Cinema 08</div><code>Nature documentary cinematic, majestic orchestral with ethnic flute, vast landscape feeling, 70 BPM, Planet Earth atmosphere, awe-inspiring and epic</code></div>
+          <div class="prompt-example"><div class="pe-label">Cinema 09</div><code>Nostalgic coming-of-age film score, warm acoustic guitar with gentle strings, vintage 8mm film feeling, 72 BPM, innocent and wistful, summer memory</code></div>
+          <div class="prompt-example"><div class="pe-label">Cinema 10</div><code>Space exploration cinematic, ethereal synth orchestra with deep sub-bass, cosmic scale and wonder, 64 BPM, Interstellar-inspired vastness, emotional and grand</code></div>
+        </div>
+      </div>
+      <div class="accord-item">
+        <div class="accord-head" onclick="toggleAccord(this)"><span>🧘 명상 / 힐링 프롬프트 (10선)</span><span class="arr">▼</span></div>
+        <div class="accord-body">
+          <div class="prompt-example"><div class="pe-label">Heal 01</div><code>432 Hz healing frequency meditation, pure sine tones with gentle overtones, binaural beat undertone, no rhythm, purely therapeutic, deep relaxation induction</code></div>
+          <div class="prompt-example"><div class="pe-label">Heal 02</div><code>Yoga flow ambient, soft sitar with gentle tabla, organic pad textures, 60 BPM, Indian classical influence, spiritual and grounding, sunrise energy</code></div>
+          <div class="prompt-example"><div class="pe-label">Heal 03</div><code>Chakra alignment sound bath, crystal bowls with ascending tonal progression, ethereal choir, no percussion, each section targeting different energy center</code></div>
+          <div class="prompt-example"><div class="pe-label">Heal 04</div><code>Forest bathing ambient, birdsong with gentle stream sounds, soft flute melody weaving through, 55 BPM, Japanese shinrin-yoku inspired, deeply calming</code></div>
+          <div class="prompt-example"><div class="pe-label">Heal 05</div><code>Breathwork meditation music, rhythmic soft pulse at 6 breaths per minute, soothing pads that expand and contract, 50 BPM, guiding natural breathing pattern</code></div>
+          <div class="prompt-example"><div class="pe-label">Heal 06</div><code>Tibetan monastery ambient, deep throat singing drones with temple bells, ancient and sacred atmosphere, 48 BPM, spiritual journey, cave-like reverb</code></div>
+          <div class="prompt-example"><div class="pe-label">Heal 07</div><code>Reiki healing session music, ultra-gentle piano with crystalline bell textures, pure and clean production, 52 BPM, angelic and serene, hospital-grade calming</code></div>
+          <div class="prompt-example"><div class="pe-label">Heal 08</div><code>Morning mindfulness meditation, soft chimes with warm pad progression, gradual awakening energy, 58 BPM, fresh and clear like morning dew, gentle optimism</code></div>
+          <div class="prompt-example"><div class="pe-label">Heal 09</div><code>Emotional release healing music, deeply moving cello solo with ambient support, cathartic and transformative, 62 BPM, permission to feel, therapeutic</code></div>
+          <div class="prompt-example"><div class="pe-label">Heal 10</div><code>Gratitude meditation ambient, warm harmonics with gentle harp and soft choir, golden light feeling, 56 BPM, heart-opening, thankful and peaceful</code></div>
+        </div>
+      </div>
+      <div class="accord-item">
+        <div class="accord-head" onclick="toggleAccord(this)"><span>🎹 감성 피아노 프롬프트 (10선)</span><span class="arr">▼</span></div>
+        <div class="accord-body">
+          <div class="prompt-example"><div class="pe-label">Piano 01</div><code>Emotional solo grand piano, deeply expressive with dynamic range from whisper to forte, Steinway concert hall sound, 68 BPM, Chopin-inspired romanticism, heartfelt</code></div>
+          <div class="prompt-example"><div class="pe-label">Piano 02</div><code>Minimalist piano ambient, sparse notes with long silences between, huge reverb space, 54 BPM, Nils Frahm-inspired felt piano, intimate late-night recording</code></div>
+          <div class="prompt-example"><div class="pe-label">Piano 03</div><code>Rainy window piano, gentle melodic phrases with rain sound texture, reflective and lonely, 64 BPM, apartment recording atmosphere, warm and sad</code></div>
+          <div class="prompt-example"><div class="pe-label">Piano 04</div><code>Upright piano with imperfections, slightly detuned warm tone, simple but beautiful melody, 70 BPM, vintage recording quality, nostalgic childhood memories</code></div>
+          <div class="prompt-example"><div class="pe-label">Piano 05</div><code>Piano and strings duet, emotional dialogue between solo piano and solo cello, 66 BPM, chamber music intimacy, bittersweet love story, classical crossover</code></div>
+          <div class="prompt-example"><div class="pe-label">Piano 06</div><code>Bright hopeful piano, major key with gentle ascending phrases, morning sunlight feeling, 76 BPM, light and airy touch, new beginning energy</code></div>
+          <div class="prompt-example"><div class="pe-label">Piano 07</div><code>Dark emotional piano, minor key with dramatic pauses, intense and brooding, 60 BPM, concert hall reverb, thunderstorm atmosphere, powerful dynamics</code></div>
+          <div class="prompt-example"><div class="pe-label">Piano 08</div><code>Jazz piano solo, sophisticated chord voicings, Bill Evans-inspired harmony, 72 BPM, smoky jazz club atmosphere, late night sophistication, brush drums in background</code></div>
+          <div class="prompt-example"><div class="pe-label">Piano 09</div><code>Prepared piano experimental ambient, unusual textures from objects on strings, hypnotic repeating patterns, 58 BPM, avant-garde yet accessible, curious and explorative</code></div>
+          <div class="prompt-example"><div class="pe-label">Piano 10</div><code>Emotional piano and electronic hybrid, acoustic piano blending with warm synth pads and subtle glitch textures, 68 BPM, modern classical, Ólafur Arnalds-inspired beauty</code></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 고급 팁 -->
+  <div class="sub-content" id="prompt-tips">
+    <div class="card card-accent">
+      <h3><span class="ico ico-amber">🎓</span>프롬프트 고급 테크닉</h3>
+      <div class="step-list">
+        <div class="step-item">
+          <h4>네거티브 프롬프트 활용</h4>
+          <p>"no drums, no vocals, no percussion" — 원하지 않는 요소를 명시적으로 제외하면 결과물의 정확도가 높아집니다.</p>
+        </div>
+        <div class="step-item">
+          <h4>레퍼런스 공간 묘사</h4>
+          <p>"recorded in a large cathedral", "intimate bedroom recording" — 녹음 공간을 묘사하면 리버브와 공간감이 자연스러워집니다.</p>
+        </div>
+        <div class="step-item">
+          <h4>곡 구조 지시</h4>
+          <p>"starts quiet with solo piano, gradually builds with strings joining at 1 minute, reaches climax at 2 minutes, then fades" — 곡의 전개를 지시할 수 있습니다.</p>
+        </div>
+        <div class="step-item">
+          <h4>프로덕션 품질 지정</h4>
+          <p>"professional studio mastering, broadcast-ready, -14 LUFS, wide dynamic range" — 기술적 품질을 높이는 키워드.</p>
+        </div>
+        <div class="step-item">
+          <h4>반복 생성 & 선별</h4>
+          <p>같은 프롬프트로 3~5회 생성한 후 최고 퀄리티를 선별하세요. Suno는 매번 다른 결과를 줍니다. 양보다 질이 중요합니다.</p>
+        </div>
+        <div class="step-item">
+          <h4>Extend & Remix 기능 활용</h4>
+          <p>짧은 트랙을 Extend로 늘려 4~5분 트랙으로 완성하거나, 좋은 부분만 이어붙여 자연스러운 긴 곡을 만들 수 있습니다.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="alert alert-info">
+      <div class="alert-title">💡 "사람의 손길" 추가 전략 (YouTube 수익화 핵심)</div>
+      <p>YouTube는 100% AI 생성물의 수익화를 거부합니다. 다음 중 하나 이상을 반드시 추가하세요:<br>
+      • 직접 작성한 오리지널 가사<br>
+      • 무료 DAW(Audacity, GarageBand)로 인트로/아웃트로 편집<br>
+      • 여러 Suno 트랙을 믹싱하여 새로운 구성 제작<br>
+      • Premier 플랜의 Stems 분리로 리믹스 제작<br>
+      • 영상에 직접 나레이션 또는 코멘터리 녹음</p>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== TAB 3: YouTube ==================== -->
+<section class="section" id="tab-youtube">
+  <div class="section-header">
+    <div class="section-num">Module 03</div>
+    <h2 class="section-title">YouTube 영상 제작 워크플로우</h2>
+    <p class="section-desc">Suno 트랙을 YouTube 수익화에 적합한 고품질 영상으로 변환하는 전체 과정을 다룹니다.</p>
+  </div>
+
+  <div class="alert alert-danger">
+    <div class="alert-title">🚫 2026 YouTube 핵심 정책</div>
+    <p>2025년 7월 이후 YouTube는 "반복적 콘텐츠" 정책을 <strong>"비정통 콘텐츠(Inauthentic Content)"</strong>로 강화했습니다. <strong>정적 이미지 + AI 음악만 올리면 수익화 거부</strong>됩니다. 반드시 인간적 창의성(비주얼 제작, 내레이션, 스토리텔링)을 더해야 합니다.</p>
+  </div>
+
+  <h3 style="margin:2rem 0 1rem;font-family:var(--font-display);font-size:1.1rem;">📐 영상 제작 전체 워크플로우</h3>
+  <div class="workflow">
+    <div class="wf-node"><div class="wf-icon">🎹</div><div class="wf-label">Suno 제작</div><div class="wf-detail">프롬프트 → 트랙 생성 → 선별</div></div>
+    <div class="wf-arrow">→</div>
+    <div class="wf-node"><div class="wf-icon">✂️</div><div class="wf-label">오디오 편집</div><div class="wf-detail">Audacity 인트로/아웃트로 추가</div></div>
+    <div class="wf-arrow">→</div>
+    <div class="wf-node"><div class="wf-icon">🖼️</div><div class="wf-label">비주얼 제작</div><div class="wf-detail">Canva / AI 영상 / 스톡</div></div>
+    <div class="wf-arrow">→</div>
+    <div class="wf-node"><div class="wf-icon">🎬</div><div class="wf-label">영상 편집</div><div class="wf-detail">CapCut / DaVinci</div></div>
+    <div class="wf-arrow">→</div>
+    <div class="wf-node"><div class="wf-icon">📤</div><div class="wf-label">업로드</div><div class="wf-detail">메타데이터 + AI 공개</div></div>
+  </div>
+
+  <div class="card-grid-2" style="margin-top:2rem;">
+    <div class="card card-accent">
+      <h3><span class="ico ico-amber">🎬</span>비주얼 제작 방법 (난이도별)</h3>
+      <ul>
+        <li><strong>★☆☆ Canva 영상 템플릿</strong> — 무료 애니메이션 템플릿에 텍스트 오버레이. 가장 쉽고 빠름. 15~30분 소요.</li>
+        <li><strong>★☆☆ 오디오 비주얼라이저</strong> — Renderforest, audiomotion 등으로 음악에 반응하는 파형 영상 자동 생성.</li>
+        <li><strong>★★☆ Pexels/Pixabay 스톡 영상</strong> — 무료 자연풍경 영상 + 텍스트 오버레이 + 서서히 줌인/아웃 효과.</li>
+        <li><strong>★★☆ AI 이미지 슬라이드쇼</strong> — Midjourney/DALL-E/Ideogram으로 아트워크 10~20장 생성 → 슬로우 전환 영상.</li>
+        <li><strong>★★★ AI 영상 생성</strong> — RunwayML, Pika, Kling으로 분위기 맞는 영상 클립 생성 → 편집.</li>
+        <li><strong>★★★ 가사 영상 (Lyric Video)</strong> — CapCut에서 타이핑 효과로 가사가 나타나는 영상 제작.</li>
+      </ul>
+    </div>
+
+    <div class="card card-violet">
+      <h3><span class="ico ico-violet">📝</span>YouTube 업로드 최적화</h3>
+      <ul>
+        <li><strong>제목 공식:</strong> [감정] + [장르] + [용도] + [키워드]<br><em>예: "Peaceful Piano for Deep Sleep | 3 Hours Relaxing Music"</em></li>
+        <li><strong>설명란 필수 포함:</strong> AI 도구 사용 명시 + 트랙 목록 + 타임스탬프 + 관련 재생목록 링크</li>
+        <li><strong>태그:</strong> sleep music, relaxing piano, ambient, meditation 등 관련 키워드 15~20개</li>
+        <li><strong>썸네일:</strong> 감성적 이미지 + 간결한 텍스트 + 일관된 브랜드 컬러 (Canva 무료 템플릿 활용)</li>
+        <li><strong>AI 공개:</strong> YouTube Studio → 세부정보 → "AI 또는 합성 미디어 사용" 체크</li>
+        <li><strong>엔드스크린:</strong> 다음 영상 + 구독 버튼 + 재생목록 연결</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card card-emerald" style="margin-top:1.25rem;">
+    <h3><span class="ico ico-emerald">📊</span>YPP (YouTube 파트너 프로그램) 달성 전략</h3>
+    <table class="data-table">
+      <tr><th>조건</th><th>기준</th><th>달성 전략</th></tr>
+      <tr><td>구독자</td><td>1,000명</td><td>Shorts 클립으로 빠른 유입 + 롱폼으로 유지</td></tr>
+      <tr><td>시청 시간</td><td>4,000시간 (12개월)</td><td>1시간 컴필레이션 1개 = 수십~수백 시간 가능</td></tr>
+      <tr><td>또는 Shorts 조회</td><td>1,000만 회</td><td>매일 1~2개 Shorts 업로드</td></tr>
+    </table>
+    <div class="alert alert-info" style="margin-top:1rem;">
+      <div class="alert-title">💡 가장 효과적인 전략</div>
+      <p><strong>롱폼(1~3시간) 수면/공부 음악</strong>을 주력으로 → 시청 시간 빠르게 축적. <strong>30~60초 Shorts</strong>를 매일 → 구독자 빠른 성장. 두 가지를 동시에 운영하면 3~6개월 안에 YPP 달성이 현실적입니다.</p>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:1.25rem;">
+    <h3><span class="ico ico-amber">🎙️</span>5~10초 인트로 스크립트 예시</h3>
+    <p style="margin-bottom:1rem;">YouTube 수익화의 핵심은 "사람의 창작"을 증명하는 것입니다. 간단한 음성 인트로만으로도 충분합니다:</p>
+    <div class="prompt-example">
+      <div class="pe-label">인트로 스크립트 1 (한국어)</div>
+      <code>"안녕하세요, Emotional Orbit입니다. 오늘은 비 오는 밤, 잠들기 전에 듣기 좋은 감성 피아노 음악을 준비했습니다. 편안한 밤 되세요."</code>
+    </div>
+    <div class="prompt-example">
+      <div class="pe-label">인트로 스크립트 2 (영어 - 글로벌 타겟)</div>
+      <code>"Welcome to Emotional Orbit. Tonight, I've crafted a collection of gentle piano melodies designed to help you drift into peaceful sleep. Close your eyes and let the music carry you."</code>
+    </div>
+    <div class="prompt-example">
+      <div class="pe-label">인트로 스크립트 3 (Making-of 스타일)</div>
+      <code>"이 트랙은 새벽 3시에 떠오른 멜로디를 AI와 함께 발전시킨 곡입니다. 비 오는 도시의 감성을 담고 싶었어요. 어떤 느낌이 드시는지 댓글로 알려주세요."</code>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== TAB 4: DistroKid ==================== -->
+<section class="section" id="tab-distrokid">
+  <div class="section-header">
+    <div class="section-num">Module 04</div>
+    <h2 class="section-title">DistroKid 설정 & 스트리밍 배포</h2>
+    <p class="section-desc">YouTube 외에 Spotify, Apple Music 등 150+ 플랫폼에 동시 배포하여 수익원을 다변화합니다.</p>
+  </div>
+
+  <div class="card card-accent">
+    <h3><span class="ico ico-amber">🚀</span>DistroKid 가입 & 설정 완전 가이드</h3>
+    <div class="step-list">
+      <div class="step-item">
+        <h4>DistroKid 가입 (distrokid.com)</h4>
+        <p>Musician 플랜 ($22.99/년) 선택. 무제한 곡 업로드 + 150+ 플랫폼 배포 포함. 신용카드 또는 PayPal 결제. 가입 시 아티스트명은 나중에 추가할 수 있으므로 계정부터 만드세요.</p>
+      </div>
+      <div class="step-item">
+        <h4>아티스트 프로필 설정</h4>
+        <p>아티스트명: "Emotional Orbit" (또는 원하는 이름) 입력. Spotify for Artists 연동 신청. Spotify 프로필 이미지 업로드. 장르 태그 설정 (ambient, piano, sleep 등).</p>
+      </div>
+      <div class="step-item">
+        <h4>트랙 준비 — 오디오 파일</h4>
+        <p>Suno에서 트랙 다운로드 (MP3). 가능하면 Audacity로 간단 마스터링 — 노이즈 제거, 페이드인/아웃, 볼륨 노멀라이즈 (-14 LUFS). WAV 포맷이 이상적이지만 MP3도 허용됨.</p>
+      </div>
+      <div class="step-item">
+        <h4>트랙 준비 — 커버 아트</h4>
+        <p>최소 3000×3000px, JPG 또는 PNG. Canva에서 무료 앨범 아트 템플릿 활용. AI 이미지 생성도 가능 (상업적 권리 확인 필수). 텍스트는 아티스트명 + 앨범/트랙명 포함.</p>
+      </div>
+      <div class="step-item">
+        <h4>업로드 — 메타데이터 입력</h4>
+        <p>트랙 제목, 아티스트명, 앨범명, 장르, 발매일 입력. 발매일은 최소 2~3일 후로 설정 (플랫폼 반영 시간 필요). ISRC 코드는 DistroKid가 자동 생성.</p>
+      </div>
+      <div class="step-item">
+        <h4>⚠️ AI 공개 체크박스 — 절대 필수!</h4>
+        <p>DistroKid 업로드 시 "Was AI used?" 질문에 반드시 체크. 미공개 적발 시 트랙 삭제 + 계정 정지 가능. 2026년부터 Spotify는 AI Credits 베타를 시행 중이므로 정직한 공개가 장기적으로 유리합니다.</p>
+      </div>
+      <div class="step-item">
+        <h4>플랫폼 선택 & 배포</h4>
+        <p>"All Stores" 선택하면 Spotify, Apple Music, Amazon Music, YouTube Music, Deezer, Tidal 등 150+ 플랫폼에 동시 배포. Spotify 반영 1~3일, Apple Music 1~5일 소요.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card-grid-2" style="margin-top:1.25rem;">
+    <div class="card card-violet">
+      <h3><span class="ico ico-violet">📊</span>배포 서비스 비교</h3>
+      <table class="data-table">
+        <tr><th>서비스</th><th>비용</th><th>AI 허용</th></tr>
+        <tr><td><strong>DistroKid</strong></td><td>$22.99/년</td><td><span class="badge badge-ok">✓ 최추천</span></td></tr>
+        <tr><td><strong>Ditto Music</strong></td><td>다양</td><td><span class="badge badge-ok">✓ 관대</span></td></tr>
+        <tr><td>TuneCore</td><td>$9.99/곡</td><td><span class="badge badge-no">✗ 거부</span></td></tr>
+        <tr><td>CD Baby</td><td>$9.95/곡</td><td><span class="badge badge-no">✗ 거부</span></td></tr>
+      </table>
+    </div>
+    <div class="card card-emerald">
+      <h3><span class="ico ico-emerald">💵</span>스트리밍 RPM 현실</h3>
+      <table class="data-table">
+        <tr><th>플랫폼</th><th>1,000회당</th></tr>
+        <tr><td>Spotify</td><td>$3~$5</td></tr>
+        <tr><td>Apple Music</td><td>$6~$10</td></tr>
+        <tr><td>Amazon Music</td><td>$3~$4</td></tr>
+        <tr><td>YouTube Music</td><td>$1~$3</td></tr>
+        <tr><td>Tidal</td><td>$8~$12</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="alert alert-ok" style="margin-top:1.5rem;">
+    <div class="alert-title">📌 연간 총 비용 계산</div>
+    <p>Suno Pro ($10 × 12 = $120) + DistroKid ($22.99) = <strong>약 $143/년 (≈ 19만원)</strong>. 이 투자로 무제한 음악 생성 + 150개 플랫폼 무제한 배포. Suno 로열티 0%, DistroKid 로열티 0%. 수익은 100% 본인 것.</p>
+  </div>
+</section>
+
+<!-- ==================== TAB 5: 다중 수익 ==================== -->
+<section class="section" id="tab-multi">
+  <div class="section-header">
+    <div class="section-num">Module 05</div>
+    <h2 class="section-title">다중 수익화 전략</h2>
+    <p class="section-desc">하나의 트랙에서 7가지 이상의 수익을 만드는 파이프라인을 구축합니다.</p>
+  </div>
+
+  <div class="workflow" style="margin-bottom:2rem;">
+    <div class="wf-node" style="border-color:var(--amber);"><div class="wf-icon">🎹</div><div class="wf-label">1곡 생성</div><div class="wf-detail">Suno 트랙 1개</div></div>
+    <div class="wf-arrow">→</div>
+    <div class="wf-node"><div class="wf-icon">📺</div><div class="wf-label">YouTube</div><div class="wf-detail">광고 수익</div></div>
+    <div class="wf-arrow">+</div>
+    <div class="wf-node"><div class="wf-icon">🎧</div><div class="wf-label">스트리밍</div><div class="wf-detail">로열티</div></div>
+    <div class="wf-arrow">+</div>
+    <div class="wf-node"><div class="wf-icon">🛒</div><div class="wf-label">라이선싱</div><div class="wf-detail">스톡 뮤직</div></div>
+    <div class="wf-arrow">+</div>
+    <div class="wf-node"><div class="wf-icon">📱</div><div class="wf-label">SNS</div><div class="wf-detail">팬 유입</div></div>
+  </div>
+
+  <div class="accord">
+    <div class="accord-item open">
+      <div class="accord-head" onclick="toggleAccord(this)"><span>💰 수익 채널 1: YouTube 광고 수익</span><span class="arr">▼</span></div>
+      <div class="accord-body">
+        <ul>
+          <li><strong>수익 모델:</strong> YPP 가입 후 영상 내 광고 게재 → CPM/RPM 기반 수익</li>
+          <li><strong>RPM 범위:</strong> 감성 음악 니치 $3~$10 (국가·시즌·광고주에 따라 변동)</li>
+          <li><strong>핵심 전략:</strong> 1~3시간 롱폼 컴필레이션 → 광고 삽입 포인트 극대화 + 시청시간 증가</li>
+          <li><strong>기대 수익:</strong> 10만 조회/월 기준 $300~$1,000/월</li>
+          <li><strong>성장 팁:</strong> 채널 초기에는 무료 음악 제공 → 구독자 축적 후 수익화 전환</li>
+        </ul>
+      </div>
+    </div>
+    <div class="accord-item">
+      <div class="accord-head" onclick="toggleAccord(this)"><span>💰 수익 채널 2: 스트리밍 로열티</span><span class="arr">▼</span></div>
+      <div class="accord-body">
+        <ul>
+          <li><strong>배포 경로:</strong> DistroKid → Spotify, Apple Music, Amazon, YouTube Music, Tidal 등</li>
+          <li><strong>핵심:</strong> 카탈로그 크기가 수익을 결정. 100곡 이상 축적이 목표</li>
+          <li><strong>플레이리스트 전략:</strong> Spotify for Artists에서 직접 플레이리스트 생성 + 큐레이터에게 피칭</li>
+          <li><strong>기대 수익:</strong> 월 5만 스트림 기준 $150~$500 (플랫폼 믹스에 따라)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="accord-item">
+      <div class="accord-head" onclick="toggleAccord(this)"><span>💰 수익 채널 3: 스톡 뮤직 라이선싱</span><span class="arr">▼</span></div>
+      <div class="accord-body">
+        <ul>
+          <li><strong>AudioJungle (Envato):</strong> 트랙당 $5~$50, 가장 큰 마켓플레이스, 심사 있음</li>
+          <li><strong>Pond5:</strong> 가격 직접 설정, AI 음악 허용, 영상 제작자 대상</li>
+          <li><strong>Artlist:</strong> 까다로운 심사이지만 합격 시 안정적 월정액 수입</li>
+          <li><strong>감성/ambient 장르는 기업 홍보영상, 팟캐스트, 명상 앱에서 수요 높음</strong></li>
+          <li><strong>전략:</strong> "로열티 프리 감성 배경음악" 번들을 만들어 Gumroad에서 직접 판매</li>
+        </ul>
+      </div>
+    </div>
+    <div class="accord-item">
+      <div class="accord-head" onclick="toggleAccord(this)"><span>💰 수익 채널 4: Bandcamp 직접 판매</span><span class="arr">▼</span></div>
+      <div class="accord-body">
+        <ul>
+          <li><strong>모델:</strong> 팬에게 직접 앨범/트랙 판매 (수수료 10~15%만 공제)</li>
+          <li><strong>"Name Your Price"</strong> 기능 — 무료 다운로드 허용하되 팬이 자발적으로 가격 설정</li>
+          <li><strong>앨범 단위 발매:</strong> "Emotional Orbit — Midnight Collection" 등 5~10곡 묶음</li>
+          <li><strong>Bandcamp Friday:</strong> 매월 첫 금요일 수수료 0% → 프로모션 집중</li>
+        </ul>
+      </div>
+    </div>
+    <div class="accord-item">
+      <div class="accord-head" onclick="toggleAccord(this)"><span>💰 수익 채널 5: 크몽/숨고 외주 서비스</span><span class="arr">▼</span></div>
+      <div class="accord-body">
+        <ul>
+          <li><strong>서비스 예시:</strong> "AI 맞춤 배경음악 제작" — 건당 3~10만원</li>
+          <li><strong>타겟:</strong> 소규모 유튜버, 팟캐스트 운영자, 카페/매장 BGM 필요 업체</li>
+          <li><strong>포트폴리오:</strong> YouTube 채널 자체가 포트폴리오. 채널 링크로 신뢰도 확보</li>
+          <li><strong>교육 기관 타겟:</strong> 학교 행사 음악, 졸업 영상 배경음, 수업용 BGM 제작</li>
+        </ul>
+      </div>
+    </div>
+    <div class="accord-item">
+      <div class="accord-head" onclick="toggleAccord(this)"><span>💰 수익 채널 6: 교육 콘텐츠 & 강의</span><span class="arr">▼</span></div>
+      <div class="accord-body">
+        <ul>
+          <li><strong>"AI로 음악 만들기" 온라인 강의</strong> — 클래스101, Udemy에서 판매</li>
+          <li><strong>Suno 프롬프트 팩 판매:</strong> 검증된 프롬프트 50~100개를 Gumroad에서 $5~$15에 판매</li>
+          <li><strong>블로그/뉴스레터:</strong> 제작 과정을 기록 → 티스토리/브런치에 연재 → 애드센스 수익</li>
+          <li><strong>교육자 특화:</strong> "교사를 위한 AI 음악 활용법" — 교감 선생님의 교육 전문성과 결합</li>
+        </ul>
+      </div>
+    </div>
+    <div class="accord-item">
+      <div class="accord-head" onclick="toggleAccord(this)"><span>💰 수익 채널 7: SNS & 브랜드 구축</span><span class="arr">▼</span></div>
+      <div class="accord-body">
+        <ul>
+          <li><strong>YouTube Shorts:</strong> 30~60초 하이라이트 → 본 채널 유입 (Shorts 수익도 별도)</li>
+          <li><strong>TikTok / Instagram Reels:</strong> 감성 음악 + 비주얼 클립 → 팔로워 성장</li>
+          <li><strong>트래픽 플로우:</strong> Shorts/Reels → 본 채널 구독 → 스트리밍 → 라이선싱 → 외주 수주</li>
+          <li><strong>커뮤니티 구축:</strong> 디스코드/카카오톡 오픈채팅방으로 팬 커뮤니티 운영</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- 수익 계산기 -->
+  <div class="card card-accent" style="margin-top:2rem;">
+    <h3><span class="ico ico-amber">🧮</span>수익 시뮬레이터</h3>
+    <p style="margin-bottom:1rem;font-size:.88rem;color:var(--text-dim);">예상 수치를 입력하면 월 수익을 추정합니다:</p>
+    <div class="calc-grid">
+      <div class="calc-field"><label>YouTube 월 조회수</label><input type="number" id="ytViews" value="50000" oninput="calcRevenue()"></div>
+      <div class="calc-field"><label>YouTube RPM ($)</label><input type="number" id="ytRpm" value="5" step="0.5" oninput="calcRevenue()"></div>
+      <div class="calc-field"><label>스트리밍 월 재생수</label><input type="number" id="streamPlays" value="20000" oninput="calcRevenue()"></div>
+      <div class="calc-field"><label>스톡 뮤직 월 판매 건</label><input type="number" id="stockSales" value="3" oninput="calcRevenue()"></div>
+      <div class="calc-field"><label>외주 건수/월</label><input type="number" id="freelance" value="1" oninput="calcRevenue()"></div>
+      <div class="calc-field"><label>외주 건당 가격 ($)</label><input type="number" id="freelancePrice" value="50" oninput="calcRevenue()"></div>
+    </div>
+    <div class="calc-result">
+      <div class="big-num" id="totalRevenue">$0</div>
+      <div class="calc-label">예상 월 수익 (비용 제외 전)</div>
+      <p style="margin-top:.75rem;font-size:.82rem;color:var(--text-dim);" id="revenueDetail"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== TAB 6: 고도화 ==================== -->
+<section class="section" id="tab-advanced">
+  <div class="section-header">
+    <div class="section-num">Module 06</div>
+    <h2 class="section-title">고도화 & 성장 전략</h2>
+    <p class="section-desc">기본 수익화를 넘어서 채널과 수익을 기하급수적으로 성장시키는 고급 전략들입니다.</p>
+  </div>
+
+  <div class="card card-accent">
+    <h3><span class="ico ico-amber">🔥</span>전략 1: 멀티 채널 제국 구축</h3>
+    <ul>
+      <li><strong>채널 분리 전략:</strong> 니치별로 채널을 분리 — "Emotional Orbit Sleep" (수면), "Emotional Orbit Study" (공부), "Emotional Orbit Cinema" (시네마틱)</li>
+      <li><strong>왜?</strong> YouTube 알고리즘은 니치 집중 채널을 선호합니다. 채널당 100% 한 주제에 집중하면 추천률이 올라갑니다</li>
+      <li><strong>효율:</strong> 같은 트랙도 다른 편집/비주얼로 여러 채널에 활용 가능 (콘텐츠는 반드시 다르게)</li>
+      <li><strong>현실적 목표:</strong> 1개 채널 안정화 (6개월) → 2번째 채널 개설</li>
+    </ul>
+  </div>
+
+  <div class="card card-violet">
+    <h3><span class="ico ico-violet">🤖</span>전략 2: AI 워크플로우 자동화</h3>
+    <ul>
+      <li><strong>배치 생성:</strong> 주 1회 "프롬프트 세션" — 한 번에 20~30개 트랙 생성, 베스트 10개 선별</li>
+      <li><strong>비주얼 템플릿화:</strong> Canva에서 시리즈용 템플릿 만들어 두면 영상 1개당 제작시간 15분으로 단축</li>
+      <li><strong>업로드 자동화:</strong> YouTube Studio의 예약 업로드로 2주치 콘텐츠를 미리 예약</li>
+      <li><strong>메타데이터 템플릿:</strong> 제목/설명/태그 공식을 만들어 두면 매번 새로 쓸 필요 없음</li>
+      <li><strong>주간 루틴:</strong> 월(생성) → 화(편집) → 수(업로드 예약) → 목~일(프로모션·분석)</li>
+    </ul>
+  </div>
+
+  <div class="card card-emerald">
+    <h3><span class="ico ico-emerald">📈</span>전략 3: SEO & 알고리즘 해킹</h3>
+    <ul>
+      <li><strong>키워드 리서치:</strong> TubeBuddy, vidIQ로 "sleep music", "relaxing piano" 등 검색량 확인</li>
+      <li><strong>타이틀 최적화:</strong> 검색 키워드를 앞에 배치 — "Relaxing Piano Music | 3 Hours Sleep" vs "내 세 번째 음악 모음"</li>
+      <li><strong>썸네일 A/B 테스트:</strong> YouTube Studio의 테스트 기능으로 어떤 썸네일이 클릭률이 높은지 실험</li>
+      <li><strong>재생목록 전략:</strong> "Sleep Piano Collection", "Study Lo-fi Beats" 등 니치별 재생목록 구성 → 자동 재생으로 시청시간 증가</li>
+      <li><strong>타임스탬프 추가:</strong> 컴필레이션 영상에 트랙별 타임스탬프 → Google 검색 결과에 노출</li>
+    </ul>
+  </div>
+
+  <div class="card card-rose">
+    <h3><span class="ico" style="background:rgba(244,63,94,0.12);">🌍</span>전략 4: 글로벌 & 로컬 동시 공략</h3>
+    <ul>
+      <li><strong>다국어 메타데이터:</strong> 제목·설명을 한국어 + 영어 + 일본어로 작성 → 3배 노출</li>
+      <li><strong>국가별 콘텐츠:</strong> 수면 음악은 영어권, 공부 음악은 한국·일본, 명상은 인도·동남아 수요 높음</li>
+      <li><strong>현지화:</strong> 일본어 채널명 별도 운영하면 일본 시장 공략 가능 (일본 RPM이 한국보다 높음)</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3><span class="ico ico-amber">🎯</span>전략 5: 수직 통합 — "음악 + 콘텐츠 + 교육" 생태계</h3>
+    <ul>
+      <li><strong>1단계:</strong> YouTube 채널로 음악 콘텐츠 운영 (수익: 광고)</li>
+      <li><strong>2단계:</strong> 제작 과정을 교육 콘텐츠로 재가공 (수익: 강의·프롬프트 팩)</li>
+      <li><strong>3단계:</strong> 팬 커뮤니티 구축 → 멤버십/후원 (수익: Patreon/YouTube 멤버십)</li>
+      <li><strong>4단계:</strong> 브랜드 라이선싱 → 기업·광고 대행사와 계약 (수익: B2B 라이선싱)</li>
+      <li><strong>최종 목표:</strong> "Emotional Orbit"을 감성 음악 브랜드로 성장 → 다중 수익 생태계 완성</li>
+    </ul>
+  </div>
+
+  <div class="card" style="border-left:3px solid var(--sky);">
+    <h3><span class="ico" style="background:rgba(56,189,248,0.12);">🔗</span>전략 6: 바이브 코딩 + 음악 = 웹앱 수익화</h3>
+    <ul>
+      <li><strong>음악 포트폴리오 웹사이트:</strong> GitHub Pages로 아티스트 랜딩 페이지 구축 — 트랙 미리듣기 + 스트리밍/구매 링크</li>
+      <li><strong>인터랙티브 음악 플레이어:</strong> React/HTML로 감성적인 웹 플레이어 제작 → 독자적 팬 경험</li>
+      <li><strong>"AI 음악 메이커" 도구:</strong> Suno API (또는 유사 도구) + 웹 인터페이스로 맞춤 음악 생성 서비스 구축</li>
+      <li><strong>바이브 코딩 강점:</strong> 교감 선생님의 웹앱 개발 경험을 음악 비즈니스에 직접 활용 가능!</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ==================== TAB 7: 90일 플랜 ==================== -->
+<section class="section" id="tab-plan">
+  <div class="section-header">
+    <div class="section-num">Module 07</div>
+    <h2 class="section-title">90일 실행 로드맵</h2>
+    <p class="section-desc">오늘부터 시작하는 구체적인 주간별 액션 플랜입니다. 체크리스트를 하나씩 완료해 나가세요.</p>
+  </div>
+
+  <div class="timeline">
+    <div class="tl-item"><h4>🗓️ Week 1~2 — 기반 구축</h4>
+      <ul class="checklist" id="checkW1">
+        <li onclick="toggleCheck(this)"><span class="box">✓</span>Suno Pro 플랜 확인 & 프롬프트 연습 (매일 5~10곡 생성)</li>
+        <li onclick="toggleCheck(this)"><span class="box">✓</span>YouTube 채널 브랜딩 완성 (프로필·배너·소개)</li>
+        <li onclick="toggleCheck(this)"><span class="box">✓</span>DistroKid 가입 & 아티스트 프로필 설정</li>
+        <li onclick="toggleCheck(this)"><span class="box">✓</span>Canva 커버 아트 템플릿 5개 제작</li>
+        <li onclick="toggleCheck(this)"><span class="box">✓</span>Audacity 설치 & 기본 편집 학습 (30분)</li>
+        <li onclick="toggleCheck(this)"><span class="box">✓</span>첫 번째 YouTube 영상 제작 & 업로드</li>
+        <li onclick="toggleCheck(this)"><span class="box">✓</span>첫 번째 트랙 DistroKid 배포</li>
+      </ul>
+    </div>
+    <div class="tl-item"><h4>🗓️ Week 3~4 — 콘텐츠 파이프라인 가동</h4>
+      <ul class="checklist">
+        <li onclick="toggleCheck(this)"><span class="box">✓</span>YouTube 주 3회 업로드 루틴 확립</li>
+        <li onclick="toggleCheck(this)"><span class="box">✓</span>첫 번째 롱폼 컴필레이션 (30분~1시간) 제작</li>
+        <li onclick="toggleCheck(this)"><span class="box">✓</span>DistroKid으로 5곡 이상 배포</li>
+        <li onclick="toggleCheck(this)"><span class="box">✓</span>YouTube Shorts 3개 이상 제작·업로드</li>
+        <li onclick="toggleCheck(this)"><span class="box">✓</span>Spotify for Artists 연동 & 프로필 완성</li>
+        <li onclick="toggleCheck(this)"><span class="box">✓</span>Bandcamp 아티스트 페이지 개설</li>
+      </ul>
+    </div>
+    <div class="tl-item"><h4>🗓️ Week 5~8 — 성장 가속</h4>
+      <ul class="checklist">
+        <li onclick="toggleCheck(this)"><span class="box">✓</span>YouTube 총 15~20개 영상 축적</li>
+        <li onclick="toggleCheck(this)"><span class="box">✓</span>1시간짜리 롱폼 컴필레이션 2~3개 완성</li>
+        <li onclick="toggleCheck(this)"><span class="box">✓</span>스트리밍 플랫폼에 15곡 이상 배포</li>
+        <li onclick="toggleCheck(this)"><span class="box">✓</span>Shorts/Reels 크로스 플랫폼 프로모션 시작</li>
+        <li onclick="toggleCheck(this)"><span class="box">✓</span>다른 음악 채널과 콜라보/교류</li>
+        <li onclick="toggleCheck(this)"><span class="box">✓</span>YouTube Analytics 분석 → 인기 콘텐츠 유형 파악</li>
+        <li onclick="toggleCheck(this)"><span class="box">✓</span>Spotify 플레이리스트 3개 이상 생성</li>
+      </ul>
+    </div>
+    <div class="tl-item"><h4>🗓️ Week 9~12 — 수익화 & 확장</h4>
+      <ul class="checklist">
+        <li onclick="toggleCheck(this)"><span class="box">✓</span>YPP 조건 달성 여부 점검</li>
+        <li onclick="toggleCheck(this)"><span class="box">✓</span>스톡 뮤직 마켓플레이스 등록 (AudioJungle/Pond5)</li>
+        <li onclick="toggleCheck(this)"><span class="box">✓</span>크몽/숨고 서비스 등록</li>
+        <li onclick="toggleCheck(this)"><span class="box">✓</span>첫 Bandcamp 앨범 발매</li>
+        <li onclick="toggleCheck(this)"><span class="box">✓</span>수익 데이터 분석 & 전략 조정</li>
+        <li onclick="toggleCheck(this)"><span class="box">✓</span>2번째 수익 채널 활성화</li>
+        <li onclick="toggleCheck(this)"><span class="box">✓</span>3개월 회고 & 다음 분기 목표 설정</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card card-accent" style="margin-top:2rem;">
+    <h3><span class="ico ico-amber">📈</span>6개월 후 현실적 수익 예측</h3>
+    <table class="data-table">
+      <tr><th>수익원</th><th>보수적</th><th>낙관적</th></tr>
+      <tr><td>YouTube 광고</td><td>$50~$150/월</td><td>$300~$500/월</td></tr>
+      <tr><td>스트리밍 로열티</td><td>$10~$30/월</td><td>$50~$200/월</td></tr>
+      <tr><td>스톡 뮤직</td><td>$0~$20/월</td><td>$50~$150/월</td></tr>
+      <tr><td>Bandcamp 판매</td><td>$0~$10/월</td><td>$20~$50/월</td></tr>
+      <tr><td>외주 서비스</td><td>$0/월</td><td>$100~$300/월</td></tr>
+      <tr style="font-weight:700;"><td style="color:var(--amber);">합계</td><td style="color:var(--amber);">$60~$210/월</td><td style="color:var(--amber);">$520~$1,200/월</td></tr>
+    </table>
+    <p style="margin-top:1rem;font-size:.85rem;color:var(--text-dim);">꾸준히 1년 이상 지속하면 월 $500~$2,000+ 충분히 현실적. 핵심은 <strong>'꾸준함' + '다중 수익화' + '카탈로그 축적'</strong>.</p>
+  </div>
+</section>
+
+<!-- ==================== TAB 8: 도구·리소스 ==================== -->
+<section class="section" id="tab-tools">
+  <div class="section-header">
+    <div class="section-num">Module 08</div>
+    <h2 class="section-title">도구 & 리소스 허브</h2>
+    <p class="section-desc">수익화에 필요한 모든 도구와 리소스를 한곳에 정리했습니다.</p>
+  </div>
+
+  <h3 style="margin-bottom:1rem;font-family:var(--font-display);font-size:1rem;color:var(--amber);">🎵 음악 제작</h3>
+  <div class="res-grid">
+    <a class="res-card" href="https://suno.com" target="_blank"><div class="res-name">Suno AI</div><div class="res-desc">AI 음악 생성 플랫폼 (Pro $10/월)</div><div class="res-tag">핵심 도구</div></a>
+    <a class="res-card" href="https://www.audacityteam.org" target="_blank"><div class="res-name">Audacity</div><div class="res-desc">무료 오디오 편집기 (마스터링·편집)</div><div class="res-tag">무료</div></a>
+    <a class="res-card" href="https://www.apple.com/kr/garageband/" target="_blank"><div class="res-name">GarageBand</div><div class="res-desc">Mac/iOS 무료 DAW</div><div class="res-tag">무료 (Apple)</div></a>
+  </div>
+
+  <h3 style="margin:2rem 0 1rem;font-family:var(--font-display);font-size:1rem;color:var(--amber);">📺 영상 & 비주얼 제작</h3>
+  <div class="res-grid">
+    <a class="res-card" href="https://www.canva.com" target="_blank"><div class="res-name">Canva</div><div class="res-desc">썸네일·커버아트·영상 템플릿</div><div class="res-tag">무료+유료</div></a>
+    <a class="res-card" href="https://www.capcut.com" target="_blank"><div class="res-name">CapCut</div><div class="res-desc">무료 영상 편집 (모바일+PC)</div><div class="res-tag">무료</div></a>
+    <a class="res-card" href="https://www.blackmagicdesign.com/products/davinciresolve/" target="_blank"><div class="res-name">DaVinci Resolve</div><div class="res-desc">프로급 무료 영상 편집기</div><div class="res-tag">무료</div></a>
+    <a class="res-card" href="https://www.pexels.com/videos/" target="_blank"><div class="res-name">Pexels Videos</div><div class="res-desc">무료 스톡 영상 (상업적 사용 가능)</div><div class="res-tag">무료</div></a>
+    <a class="res-card" href="https://www.renderforest.com" target="_blank"><div class="res-name">Renderforest</div><div class="res-desc">오디오 비주얼라이저 자동 생성</div><div class="res-tag">무료+유료</div></a>
+  </div>
+
+  <h3 style="margin:2rem 0 1rem;font-family:var(--font-display);font-size:1rem;color:var(--amber);">🎧 배포 & 스트리밍</h3>
+  <div class="res-grid">
+    <a class="res-card" href="https://distrokid.com" target="_blank"><div class="res-name">DistroKid</div><div class="res-desc">스트리밍 배포 ($22.99/년)</div><div class="res-tag">핵심 도구</div></a>
+    <a class="res-card" href="https://artists.spotify.com" target="_blank"><div class="res-name">Spotify for Artists</div><div class="res-desc">아티스트 프로필·통계 관리</div><div class="res-tag">무료</div></a>
+    <a class="res-card" href="https://bandcamp.com" target="_blank"><div class="res-name">Bandcamp</div><div class="res-desc">팬에게 직접 판매 (수수료 10~15%)</div><div class="res-tag">무료 가입</div></a>
+  </div>
+
+  <h3 style="margin:2rem 0 1rem;font-family:var(--font-display);font-size:1rem;color:var(--amber);">💰 수익화 마켓플레이스</h3>
+  <div class="res-grid">
+    <a class="res-card" href="https://audiojungle.net" target="_blank"><div class="res-name">AudioJungle</div><div class="res-desc">스톡 뮤직 마켓플레이스 (Envato)</div><div class="res-tag">라이선싱</div></a>
+    <a class="res-card" href="https://www.pond5.com" target="_blank"><div class="res-name">Pond5</div><div class="res-desc">미디어 마켓플레이스 (가격 직접 설정)</div><div class="res-tag">라이선싱</div></a>
+    <a class="res-card" href="https://gumroad.com" target="_blank"><div class="res-name">Gumroad</div><div class="res-desc">디지털 상품 직접 판매 (프롬프트 팩 등)</div><div class="res-tag">직접 판매</div></a>
+    <a class="res-card" href="https://kmong.com" target="_blank"><div class="res-name">크몽</div><div class="res-desc">한국 프리랜서 마켓 (외주 서비스)</div><div class="res-tag">외주</div></a>
+  </div>
+
+  <h3 style="margin:2rem 0 1rem;font-family:var(--font-display);font-size:1rem;color:var(--amber);">📊 분석 & SEO</h3>
+  <div class="res-grid">
+    <a class="res-card" href="https://studio.youtube.com" target="_blank"><div class="res-name">YouTube Studio</div><div class="res-desc">채널 분석·업로드·관리</div><div class="res-tag">필수</div></a>
+    <a class="res-card" href="https://www.tubebuddy.com" target="_blank"><div class="res-name">TubeBuddy</div><div class="res-desc">YouTube SEO·키워드·태그 도구</div><div class="res-tag">무료+유료</div></a>
+    <a class="res-card" href="https://vidiq.com" target="_blank"><div class="res-name">vidIQ</div><div class="res-desc">YouTube 키워드 리서치·경쟁 분석</div><div class="res-tag">무료+유료</div></a>
+  </div>
+</section>
+
+</div><!-- /main -->
+
+<!-- Footer -->
+<footer class="footer">
+  <p style="font-size:.95rem;color:var(--text-dim);margin-bottom:.3rem;">Suno AI 음악 수익화 완전 가이드 2026</p>
+  <p style="color:var(--amber);">@emotional.orbit7</p>
+  <p style="margin-top:.75rem;">Developed by <strong>K.G.B</strong> · Oseong Vibe Coding EduHub</p>
+  <p style="margin-top:.5rem;font-size:.75rem;">본 가이드는 2026년 5월 기준 정책 반영 · 플랫폼 정책은 수시 변경될 수 있습니다</p>
+</footer>
+
+<!-- ===== SCRIPTS ===== -->
+<script>
+// Tab Navigation
+const tabs = document.querySelectorAll('.nav-tab');
+const sections = document.querySelectorAll('.section');
+
+tabs.forEach(tab => {
+  tab.addEventListener('click', () => {
+    const target = tab.dataset.tab;
+    tabs.forEach(t => t.classList.remove('active'));
+    sections.forEach(s => s.classList.remove('active'));
+    tab.classList.add('active');
+    document.getElementById(target).classList.add('active');
+    window.scrollTo({ top: document.querySelector('.nav').offsetTop, behavior: 'smooth' });
+  });
+});
+
+// Sub-tabs
+document.querySelectorAll('.sub-tab').forEach(st => {
+  st.addEventListener('click', () => {
+    const parent = st.closest('.section');
+    parent.querySelectorAll('.sub-tab').forEach(t => t.classList.remove('active'));
+    parent.querySelectorAll('.sub-content').forEach(c => c.classList.remove('active'));
+    st.classList.add('active');
+    document.getElementById(st.dataset.sub).classList.add('active');
+  });
+});
+
+// Accordion
+function toggleAccord(head) {
+  const item = head.parentElement;
+  const wasOpen = item.classList.contains('open');
+  item.parentElement.querySelectorAll('.accord-item').forEach(i => i.classList.remove('open'));
+  if (!wasOpen) item.classList.add('open');
+}
+
+// Checklist
+function toggleCheck(li) {
+  li.classList.toggle('checked');
+}
+
+// Prompt Builder
+const selections = {};
+document.querySelectorAll('.chip').forEach(chip => {
+  chip.addEventListener('click', () => {
+    const cat = chip.dataset.cat;
+    if (cat === 'bpm') {
+      const wasSelected = chip.classList.contains('selected');
+      document.querySelectorAll(`.chip[data-cat="bpm"]`).forEach(c => c.classList.remove('selected'));
+      if (!wasSelected) chip.classList.add('selected');
+    } else {
+      chip.classList.toggle('selected');
+    }
+    buildPrompt();
+  });
+});
+
+function resetPrompt() {
+  document.querySelectorAll('.chip.selected').forEach(c => c.classList.remove('selected'));
+  buildPrompt();
+}
+
+function buildPrompt() {
+  const parts = [];
+  const cats = { genre: [], mood: [], inst: [], tech: [], ctx: [], bpm: [] };
+  document.querySelectorAll('.chip.selected').forEach(c => {
+    cats[c.dataset.cat].push(c.textContent);
+  });
+  if (cats.genre.length) parts.push(cats.genre.join(', '));
+  if (cats.mood.length) parts.push(cats.mood.join(' and '));
+  if (cats.inst.length) parts.push('with ' + cats.inst.join(', '));
+  if (cats.tech.length) parts.push(cats.tech.join(', '));
+  if (cats.bpm.length) parts.push(cats.bpm[0]);
+  if (cats.ctx.length) parts.push('perfect ' + cats.ctx.join(', '));
+
+  const result = document.getElementById('promptResult');
+  const btns = '<span class="prompt-btns"><span class="prompt-copy" onclick="resetPrompt()">🔄 초기화</span><span class="prompt-copy" onclick="copyPrompt()">📋 복사</span></span>';
+  if (parts.length === 0) {
+    result.innerHTML = btns + '<span style="color:var(--text-muted)">위에서 요소를 선택하면 프롬프트가 여기에 생성됩니다...</span>';
+  } else {
+    result.innerHTML = btns + parts.join(', ');
+  }
+}
+
+function copyPrompt() {
+  const text = document.getElementById('promptResult').textContent.replace('🔄 초기화', '').replace('📋 복사', '').trim();
+  if (!text || text === '위에서 요소를 선택하면 프롬프트가 여기에 생성됩니다...') return;
+  navigator.clipboard.writeText(text).then(() => {
+    const btns = document.querySelectorAll('.prompt-btns .prompt-copy');
+    const copyBtn = btns[btns.length - 1];
+    copyBtn.textContent = '✓ 복사됨!';
+    setTimeout(() => { copyBtn.textContent = '📋 복사'; }, 2000);
+  });
+}
+
+// Revenue Calculator
+function calcRevenue() {
+  const ytViews = Number(document.getElementById('ytViews').value) || 0;
+  const ytRpm = Number(document.getElementById('ytRpm').value) || 0;
+  const streams = Number(document.getElementById('streamPlays').value) || 0;
+  const stock = Number(document.getElementById('stockSales').value) || 0;
+  const fl = Number(document.getElementById('freelance').value) || 0;
+  const flPrice = Number(document.getElementById('freelancePrice').value) || 0;
+
+  const ytRev = (ytViews / 1000) * ytRpm;
+  const streamRev = (streams / 1000) * 4;
+  const stockRev = stock * 15;
+  const flRev = fl * flPrice;
+  const total = ytRev + streamRev + stockRev + flRev;
+
+  document.getElementById('totalRevenue').textContent = '$' + Math.round(total).toLocaleString();
+  document.getElementById('revenueDetail').textContent =
+    `YouTube $${Math.round(ytRev)} + 스트리밍 $${Math.round(streamRev)} + 스톡 $${Math.round(stockRev)} + 외주 $${Math.round(flRev)}`;
+}
+calcRevenue();
+
+// Inject copy buttons into all prompt examples
+document.querySelectorAll('#prompt-examples .prompt-example').forEach(ex => {
+  const code = ex.querySelector('code');
+  if (!code) return;
+  const btn = document.createElement('span');
+  btn.className = 'pe-copy';
+  btn.textContent = '📋 복사';
+  btn.addEventListener('click', () => {
+    navigator.clipboard.writeText(code.textContent.trim()).then(() => {
+      btn.textContent = '✓ 복사됨!';
+      btn.style.opacity = '1';
+      setTimeout(() => { btn.textContent = '📋 복사'; btn.style.opacity = ''; }, 2000);
+    });
+  });
+  ex.appendChild(btn);
+});
+
+// Progress bar
+window.addEventListener('scroll', () => {
+  const h = document.documentElement.scrollHeight - window.innerHeight;
+  const pct = h > 0 ? (window.scrollY / h) * 100 : 0;
+  document.getElementById('progressBar').style.width = pct + '%';
+});
+</script>
+
+</body>
+</html>
